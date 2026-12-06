@@ -1,0 +1,71 @@
+{
+  "nodes": {
+    "devshell": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791918082,
+        "narHash": "sha256-oN9JrhRfHa7MUTdUq+11dHn7u0Z4WfEA4mhzBq0/zoQ=",
+        "ref": "main",
+        "rev": "9e29c63dde99a2d80c94b3d024c9768c01544558",
+        "revCount": 373,
+        "type": "git",
+        "url": "https://github.com/numtide/devshell.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "https://github.com/numtide/devshell.git"
+      }
+    },
+    "infix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796356425,
+        "narHash": "sha256-FVuzgMZvVrwJqfWWXdedMseT45BG/1cZOS5kv34BTF0=",
+        "ref": "main",
+        "rev": "72c6cae52e7fc01cc451568d7b54462683d6aa10",
+        "revCount": 237,
+        "type": "git",
+        "url": "https://github.com/brsvh/infix.git"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "https://github.com/brsvh/infix.git"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796090349,
+        "narHash": "sha256-5srci57zsJ5GoJXaLjCpxTUI/D8FJTt+uDCcC4gMcC0=",
+        "ref": "nixpkgs-unstable",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
+        "revCount": 1133810,
+        "type": "git",
+        "url": "https://github.com/NixOS/nixpkgs.git"
+      },
+      "original": {
+        "ref": "nixpkgs-unstable",
+        "type": "git",
+        "url": "https://github.com/NixOS/nixpkgs.git"
+      }
+    },
+    "root": {
+      "inputs": {
+        "devshell": "devshell",
+        "infix": "infix",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
