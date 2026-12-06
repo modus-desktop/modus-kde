@@ -1,0 +1,33 @@
+repository:
+  name: modus-kde
+  description: Modus Themes Standard light and dark themes for KDE Plasma.
+  private: false
+  topics:
+    - breeze
+    - color-scheme
+    - kate
+    - kde
+    - kde-plasma
+    - konsole
+    - modus-themes
+    - nix-flake
+    - plasma6
+
+  has_issues: true
+  has_pull_requests: true
+  has_discussions: false
+  has_projects: false
+  has_wiki: false
+  has_downloads: false
+
+  default_branch: main
+
+  allow_squash_merge: true
+  allow_merge_commit: false
+  allow_rebase_merge: true
+  allow_auto_merge: false
+  allow_update_branch: true
+  delete_branch_on_merge: true
+
+  enable_vulnerability_alerts: false
+  enable_automated_security_fixes: false
