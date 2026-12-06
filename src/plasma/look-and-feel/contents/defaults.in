@@ -5,7 +5,7 @@ widgetStyle=Breeze
 ColorScheme=@META_SCHEME_ID@
 
 [plasmarc][Theme]
-name=@META_DESKTOP_THEME_ID@
+name=default
 
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.breeze

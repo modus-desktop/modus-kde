@@ -71,8 +71,12 @@ On Plasma 6.5 and newer, configure *Colors & Themes → Global Theme → Day/Nig
 Cycle* with ~Modus Operandi~ for day and ~Modus Vivendi~ for night for
 automatic switching.
 
-The Global Theme intentionally leaves icon themes, cursor themes, and
-wallpapers untouched.
+The Global Themes use Plasma's ~default~ style so panels and consumers such as
+~fcitx5-plasma-theme-generator~ follow ~ColorScheme~ updates cleanly (matching
+KDE's official Breeze Global Themes), and intentionally leave icon themes,
+cursor themes, and wallpapers untouched.  Standalone fixed-palette Plasma
+Styles (~modus-operandi~ / ~modus-vivendi~) remain available for manual
+selection below.
 
 *** Individual Components
 
