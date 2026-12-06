@@ -1,0 +1,112 @@
+import QtQuick
+import org.kde.kirigami as Kirigami
+
+Rectangle {
+  id: root
+  color: "@HEX_BG_MAIN@"
+
+  property int stage
+
+  onStageChanged: {
+    if (stage === 1) {
+      introAnimation.running = true;
+    } else if (stage === 5) {
+      fadeOutAnimation.running = true;
+    }
+  }
+
+  Item {
+    id: content
+    anchors.fill: parent
+    opacity: 0
+
+    Column {
+      anchors.centerIn: parent
+      spacing: Kirigami.Units.gridUnit
+
+      Rectangle {
+        id: emblem
+        anchors.horizontalCenter: parent.horizontalCenter
+        width: Kirigami.Units.gridUnit * 4
+        height: width
+        radius: width / 2
+        color: "transparent"
+        border.width: 3
+        border.color: "@HEX_ACCENT_TEXT@"
+
+        Rectangle {
+          anchors.centerIn: parent
+          width: parent.width * 0.45
+          height: width
+          radius: width / 2
+          color: "@HEX_ACCENT_BG@"
+        }
+      }
+
+      Text {
+        anchors.horizontalCenter: parent.horizontalCenter
+        text: "@META_NAME@"
+        color: "@HEX_FG_MAIN@"
+        font.pixelSize: Kirigami.Units.gridUnit * 1.25
+        font.weight: Font.Medium
+        textFormat: Text.PlainText
+      }
+
+      Rectangle {
+        id: progressTrack
+        anchors.horizontalCenter: parent.horizontalCenter
+        width: Kirigami.Units.gridUnit * 12
+        height: 4
+        radius: 2
+        color: "@HEX_BG_INACTIVE@"
+
+        Rectangle {
+          anchors.left: parent.left
+          anchors.top: parent.top
+          anchors.bottom: parent.bottom
+          radius: parent.radius
+          color: "@HEX_ACCENT_TEXT@"
+          width: parent.width * Math.min(Math.max(root.stage, 1), 6) / 6
+
+          Behavior on width {
+            enabled: Kirigami.Units.longDuration > 1
+
+            NumberAnimation {
+              duration: Kirigami.Units.longDuration
+              easing.type: Easing.InOutQuad
+            }
+          }
+        }
+      }
+    }
+
+    Text {
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      anchors.margins: Kirigami.Units.gridUnit
+      text: "KDE Plasma"
+      color: "@HEX_FG_DIM@"
+      textFormat: Text.PlainText
+    }
+  }
+
+  OpacityAnimator {
+    id: introAnimation
+    running: false
+    target: content
+    from: 0
+    to: 1
+    duration: Kirigami.Units.veryLongDuration
+    easing.type: Easing.InOutQuad
+  }
+
+  OpacityAnimator {
+    id: fadeOutAnimation
+    running: false
+    target: progressTrack
+    from: 1
+    to: 0
+    duration: Kirigami.Units.longDuration
+    easing.type: Easing.InOutQuad
+  }
+}

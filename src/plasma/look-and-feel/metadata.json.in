@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bingshan Chang"
+      }
+    ],
+    "Category": "Global Theme",
+    "Description": "Modus Themes Standard @META_VARIANT_LABEL@ theme for KDE",
+    "Id": "@META_LOOK_AND_FEEL_ID@",
+    "License": "MIT",
+    "Name": "@META_NAME@",
+    "Version": "@META_VERSION@",
+    "Website": "https://github.com/modus-desktop/modus-kde"
+  }
+}

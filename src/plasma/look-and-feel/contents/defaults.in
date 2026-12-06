@@ -1,0 +1,15 @@
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
+[kdeglobals][General]
+ColorScheme=@META_SCHEME_ID@
+
+[plasmarc][Theme]
+name=@META_DESKTOP_THEME_ID@
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+
+[ksplashrc][KSplash]
+Theme=@META_LOOK_AND_FEEL_ID@

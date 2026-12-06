@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bingshan Chang"
+      }
+    ],
+    "Category": "Plasma Theme",
+    "Description": "Modus Themes Standard @META_VARIANT_LABEL@ Plasma style",
+    "EnabledByDefault": true,
+    "Id": "@META_DESKTOP_THEME_ID@",
+    "License": "MIT",
+    "Name": "@META_NAME@",
+    "Version": "@META_VERSION@",
+    "Website": "https://github.com/modus-desktop/modus-kde"
+  },
+  "X-Plasma-API": "5.0"
+}

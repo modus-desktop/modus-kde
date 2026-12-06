@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "name": "@META_NAME@",
+    "revision": 1,
+    "license": "SPDX-License-Identifier: MIT"
+  },
+  "editor-colors": {
+    "BackgroundColor": "@HEX_BG_MAIN@",
+    "BracketMatching": "@HEX_BG_PAREN_MATCH@",
+    "CodeFolding": "@HEX_BG_INACTIVE@",
+    "CurrentLine": "@HEX_BG_DIM@",
+    "CurrentLineNumber": "@HEX_FG_MAIN@",
+    "IconBorder": "@HEX_BG_DIM@",
+    "IndentationLine": "@HEX_BG_INACTIVE@",
+    "LineNumbers": "@HEX_FG_DIM@",
+    "MarkBookmark": "@HEX_BLUE@",
+    "MarkBreakpointActive": "@HEX_RED@",
+    "MarkBreakpointDisabled": "@HEX_MAGENTA_COOLER@",
+    "MarkBreakpointReached": "@HEX_YELLOW@",
+    "MarkError": "@HEX_RED@",
+    "MarkExecution": "@HEX_CYAN@",
+    "MarkWarning": "@HEX_YELLOW_WARMER@",
+    "ModifiedLines": "@HEX_YELLOW_WARMER@",
+    "ReplaceHighlight": "@HEX_BG_ADDED@",
+    "SavedLines": "@HEX_GREEN@",
+    "SearchHighlight": "@HEX_BG_SEARCH@",
+    "Separator": "@HEX_BORDER@",
+    "SpellChecking": "@HEX_RED@",
+    "TabMarker": "@HEX_BORDER@",
+    "TemplateBackground": "@HEX_BG_DIM@",
+    "TemplateFocusedPlaceholder": "@HEX_BG_CHANGED@",
+    "TemplatePlaceholder": "@HEX_BG_ADDED@",
+    "TemplateReadOnlyPlaceholder": "@HEX_BG_REMOVED@",
+    "TextSelection": "@HEX_ACCENT_SUBTLE@",
+    "WordWrapMarker": "@HEX_BG_INACTIVE@"
+  },
+  "text-styles": {
+    "Normal": {
+      "text-color": "@HEX_FG_MAIN@",
+      "selected-text-color": "@HEX_FG_MAIN@"
+    },
+    "Keyword": {
+      "text-color": "@HEX_MAGENTA_COOLER@",
+      "selected-text-color": "@HEX_MAGENTA_COOLER@",
+      "bold": true
+    },
+    "Function": {
+      "text-color": "@HEX_MAGENTA@",
+      "selected-text-color": "@HEX_MAGENTA@"
+    },
+    "Variable": {
+      "text-color": "@HEX_CYAN@",
+      "selected-text-color": "@HEX_CYAN@"
+    },
+    "ControlFlow": {
+      "text-color": "@HEX_MAGENTA_COOLER@",
+      "selected-text-color": "@HEX_MAGENTA_COOLER@",
+      "bold": true
+    },
+    "Operator": {
+      "text-color": "@HEX_FG_MAIN@",
+      "selected-text-color": "@HEX_FG_MAIN@"
+    },
+    "BuiltIn": {
+      "text-color": "@HEX_MAGENTA_WARMER@",
+      "selected-text-color": "@HEX_MAGENTA_WARMER@"
+    },
+    "Extension": {
+      "text-color": "@HEX_CYAN_WARMER@",
+      "selected-text-color": "@HEX_CYAN_WARMER@"
+    },
+    "Preprocessor": {
+      "text-color": "@HEX_RED_COOLER@",
+      "selected-text-color": "@HEX_RED_COOLER@"
+    },
+    "Attribute": {
+      "text-color": "@HEX_CYAN_COOLER@",
+      "selected-text-color": "@HEX_CYAN_COOLER@"
+    },
+    "Char": {
+      "text-color": "@HEX_BLUE_COOLER@",
+      "selected-text-color": "@HEX_BLUE_COOLER@"
+    },
+    "SpecialChar": {
+      "text-color": "@HEX_MAGENTA_WARMER@",
+      "selected-text-color": "@HEX_MAGENTA_WARMER@"
+    },
+    "String": {
+      "text-color": "@HEX_BLUE_WARMER@",
+      "selected-text-color": "@HEX_BLUE_WARMER@"
+    },
+    "VerbatimString": {
+      "text-color": "@HEX_BLUE_COOLER@",
+      "selected-text-color": "@HEX_BLUE_COOLER@"
+    },
+    "SpecialString": {
+      "text-color": "@HEX_CYAN_WARMER@",
+      "selected-text-color": "@HEX_CYAN_WARMER@"
+    },
+    "Import": {
+      "text-color": "@HEX_RED_COOLER@",
+      "selected-text-color": "@HEX_RED_COOLER@"
+    },
+    "DataType": {
+      "text-color": "@HEX_CYAN_COOLER@",
+      "selected-text-color": "@HEX_CYAN_COOLER@"
+    },
+    "DecVal": {
+      "text-color": "@HEX_BLUE_WARMER@",
+      "selected-text-color": "@HEX_BLUE_WARMER@"
+    },
+    "BaseN": {
+      "text-color": "@HEX_BLUE_WARMER@",
+      "selected-text-color": "@HEX_BLUE_WARMER@"
+    },
+    "Float": {
+      "text-color": "@HEX_BLUE_WARMER@",
+      "selected-text-color": "@HEX_BLUE_WARMER@"
+    },
+    "Constant": {
+      "text-color": "@HEX_BLUE_COOLER@",
+      "selected-text-color": "@HEX_BLUE_COOLER@"
+    },
+    "Comment": {
+      "text-color": "@HEX_FG_DIM@",
+      "selected-text-color": "@HEX_FG_DIM@"
+    },
+    "Documentation": {
+      "text-color": "@HEX_GREEN_COOLER@",
+      "selected-text-color": "@HEX_GREEN_COOLER@",
+      "italic": true
+    },
+    "Annotation": {
+      "text-color": "@HEX_YELLOW_COOLER@",
+      "selected-text-color": "@HEX_YELLOW_COOLER@"
+    },
+    "CommentVar": {
+      "text-color": "@HEX_CYAN_COOLER@",
+      "selected-text-color": "@HEX_CYAN_COOLER@"
+    },
+    "RegionMarker": {
+      "text-color": "@HEX_FG_ALT@",
+      "selected-text-color": "@HEX_FG_ALT@",
+      "background-color": "@HEX_BG_DIM@"
+    },
+    "Information": {
+      "text-color": "@HEX_BLUE@",
+      "selected-text-color": "@HEX_BLUE@"
+    },
+    "Warning": {
+      "text-color": "@HEX_YELLOW_WARMER@",
+      "selected-text-color": "@HEX_YELLOW_WARMER@"
+    },
+    "Alert": {
+      "text-color": "@HEX_RED@",
+      "selected-text-color": "@HEX_RED@",
+      "background-color": "@HEX_BG_REMOVED@",
+      "bold": true
+    },
+    "Error": {
+      "text-color": "@HEX_RED@",
+      "selected-text-color": "@HEX_RED@",
+      "underline": true
+    },
+    "Others": {
+      "text-color": "@HEX_YELLOW_COOLER@",
+      "selected-text-color": "@HEX_YELLOW_COOLER@"
+    }
+  }
+}
