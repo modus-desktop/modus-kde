@@ -13,8 +13,8 @@ Included components:
 
 - KDE Color Schemes (~ModusOperandi~, ~ModusVivendi~)
 - Plasma Styles (~modus-operandi~, ~modus-vivendi~, inheriting Breeze SVGs)
-- Global Themes (~org.modus-desktop.operandi~, ~org.modus-desktop.vivendi~)
-  with matching QML Splash Screens
+- Global Themes (~io.github.modus-desktop.operandi~,
+  ~io.github.modus-desktop.vivendi~) with matching QML Splash Screens
 - Konsole color schemes (~ModusOperandi~, ~ModusVivendi~)
 - KSyntaxHighlighting themes for Kate, KWrite, and KDevelop (~modus-operandi~,
   ~modus-vivendi~)
@@ -64,7 +64,7 @@ Open *System Settings → Colors & Themes → Global Theme* and select
 ~Modus Operandi~ or ~Modus Vivendi~, or apply from the command line:
 
 #+begin_src sh
-plasma-apply-lookandfeel -a org.modus-desktop.operandi
+plasma-apply-lookandfeel -a io.github.modus-desktop.operandi
 #+end_src
 
 On Plasma 6.5 and newer, configure *Colors & Themes → Global Theme → Day/Night

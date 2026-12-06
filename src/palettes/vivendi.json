@@ -4,7 +4,7 @@
     "name": "Modus Vivendi",
     "scheme_id": "ModusVivendi",
     "desktop_theme_id": "modus-vivendi",
-    "look_and_feel_id": "org.modus-desktop.vivendi",
+    "look_and_feel_id": "io.github.modus-desktop.vivendi",
     "variant_label": "dark",
     "version": "0.1.0"
   },

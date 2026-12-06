@@ -47,8 +47,8 @@ uninstall:
 		"$(DESTDIR)$(DATADIR)/color-schemes/ModusVivendi.colors" \
 		"$(DESTDIR)$(DATADIR)/plasma/desktoptheme/modus-operandi" \
 		"$(DESTDIR)$(DATADIR)/plasma/desktoptheme/modus-vivendi" \
-		"$(LNF_DIR)/org.modus-desktop.operandi" \
-		"$(LNF_DIR)/org.modus-desktop.vivendi" \
+		"$(LNF_DIR)/io.github.modus-desktop.operandi" \
+		"$(LNF_DIR)/io.github.modus-desktop.vivendi" \
 		"$(DESTDIR)$(DATADIR)/konsole/ModusOperandi.colorscheme" \
 		"$(DESTDIR)$(DATADIR)/konsole/ModusVivendi.colorscheme" \
 		"$(SYNTAX_DIR)/modus-operandi.theme" \

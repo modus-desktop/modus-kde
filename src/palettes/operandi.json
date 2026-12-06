@@ -4,7 +4,7 @@
     "name": "Modus Operandi",
     "scheme_id": "ModusOperandi",
     "desktop_theme_id": "modus-operandi",
-    "look_and_feel_id": "org.modus-desktop.operandi",
+    "look_and_feel_id": "io.github.modus-desktop.operandi",
     "variant_label": "light",
     "version": "0.1.0"
   },
