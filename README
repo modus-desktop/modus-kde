@@ -1,0 +1,96 @@
+# README --- modus-kde README -*- coding: utf-8; mode: org; -*-
+
+#+startup: noindent
+
+* modus-kde
+
+KDE Plasma 6 themes based on the
+[[https://protesilaos.com/emacs/modus-themes][Modus Themes]] Standard palettes:
+~Modus Operandi~ (light) and ~Modus Vivendi~ (dark), preserving native Breeze
+widget geometry, window decorations, and Plasma adaptive translucency.
+
+Included components:
+
+- KDE Color Schemes (~ModusOperandi~, ~ModusVivendi~)
+- Plasma Styles (~modus-operandi~, ~modus-vivendi~, inheriting Breeze SVGs)
+- Global Themes (~org.modus-desktop.operandi~, ~org.modus-desktop.vivendi~)
+  with matching QML Splash Screens
+- Konsole color schemes (~ModusOperandi~, ~ModusVivendi~)
+- KSyntaxHighlighting themes for Kate, KWrite, and KDevelop (~modus-operandi~,
+  ~modus-vivendi~)
+
+** Installation
+
+*** Nix
+
+Add the flake input and apply ~overlays.default~ to get ~pkgs.modus-kde~:
+
+#+begin_src nix
+{
+  inputs = {
+    modus-kde = {
+      inputs = {
+        nixpkgs = {
+          follows = "nixpkgs";
+        };
+      };
+
+      url = "git+https://github.com/modus-desktop/modus-kde.git";
+    };
+  };
+}
+#+end_src
+
+Adding ~pkgs.modus-kde~ to ~environment.systemPackages~ (NixOS) or
+~home.packages~ (Home Manager) exposes all themes to Plasma and KDE
+applications via ~XDG_DATA_DIRS~.
+
+*** Make
+
+Requires GNU Make and Python 3 (standard library only):
+
+#+begin_src sh
+make
+make install PREFIX="$HOME/.local"
+#+end_src
+
+Packagers may set ~DESTDIR~, ~PREFIX~, and ~DATADIR~.
+
+** Usage
+
+*** Global Theme
+
+Open *System Settings → Colors & Themes → Global Theme* and select
+~Modus Operandi~ or ~Modus Vivendi~, or apply from the command line:
+
+#+begin_src sh
+plasma-apply-lookandfeel -a org.modus-desktop.operandi
+#+end_src
+
+On Plasma 6.5 and newer, configure *Colors & Themes → Global Theme → Day/Night
+Cycle* with ~Modus Operandi~ for day and ~Modus Vivendi~ for night for
+automatic switching.
+
+The Global Theme intentionally leaves icon themes, cursor themes, and
+wallpapers untouched.
+
+*** Individual Components
+
+Each component can also be selected independently:
+
+- *Color Schemes*: System Settings → Colors & Themes → Colors
+  (~Modus Operandi~ / ~Modus Vivendi~)
+- *Plasma Style*: System Settings → Colors & Themes → Plasma Style
+  (~Modus Operandi~ / ~Modus Vivendi~)
+- *Konsole*: Settings → Edit Current Profile → Appearance → Color Scheme
+  (~Modus Operandi~ / ~Modus Vivendi~)
+- *Kate / KWrite / KDevelop*: Settings → Configure → Color Themes
+  (~Modus Operandi~ / ~Modus Vivendi~)
+
+** License
+
+The modus-kde source code is free software: you can redistribute it and/or
+modify it under the terms of the MIT License.  See [[file:COPYING][COPYING]]
+for the software license text.
+
+# README ends here
